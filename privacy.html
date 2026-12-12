@@ -1,0 +1,98 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>The Lamb Jam Privacy Policy</title>
+<style>
+  body { font-family: system-ui, -apple-system, "Segoe UI", sans-serif; line-height: 1.6;
+         max-width: 46rem; margin: 0 auto; padding: 1.5rem 1.25rem 4rem; color: #1f2328; background: #fbfaf6; }
+  h1 { font-size: 1.9rem; margin-bottom: .25rem; }
+  h2 { font-size: 1.2rem; margin-top: 2rem; }
+  nav { font-size: .95rem; margin-bottom: 1.5rem; }
+  a { color: #0b6e4f; }
+  @media (prefers-color-scheme: dark) { body { color: #e6e6e6; background: #16181c; } a { color: #6fd3a8; } }
+</style>
+</head>
+<body>
+<nav><a href="./">Play The Lamb Jam</a> · <a href="terms.html">Terms of Service</a></nav>
+<h1>The Lamb Jam Privacy Policy</h1>
+<p><strong>Effective date:</strong> [EFFECTIVE DATE]</p>
+<p>The Lamb Jam is a basketball game made by [OWNER NAME] ("we", "us"). The game is still in development. This policy explains what information the game, its play page, its online features and its Discord app use, why, and what choices you have. We try to collect as little as we can.</p>
+<p>If you have a question, write to [CONTACT EMAIL].</p>
+<h2>The short version</h2>
+<ul>
+  <li>You can play The Lamb Jam without an account, and we don't ask for your name or email to play.</li>
+  <li>Your settings and progress are saved on your own device.</li>
+  <li>When you play online with a friend, your devices connect to each other, and a few online services help them find each other.</li>
+  <li>Some features are optional and off unless you turn them on: a guest account for leaderboards and cloud saves, signing in with Google or Discord, and sharing playtest data.</li>
+  <li>We don't sell your information, and we don't show ads.</li>
+</ul>
+<h2>Information saved on your device</h2>
+<p>The game keeps these files on your own computer or phone (in a browser, inside the browser's storage for the play page):</p>
+<ul>
+  <li><strong>Settings:</strong> your camera, controller and sound options.</li>
+  <li><strong>Player profiles:</strong> the names you give to local players on a shared screen, with their own controller and camera options.</li>
+  <li><strong>Progress:</strong> your Flock XP and which players you have unlocked.</li>
+</ul>
+<p>These stay on your device. We can't see them. You can delete them by clearing the game's data in your browser, or by deleting the game's save folder on your computer.</p>
+<h2>Playing online with a friend</h2>
+<p>When you host or join an online room:</p>
+<ul>
+  <li><strong>The lobby.</strong> A small server run on Cloudflare gives the host a five-letter room code and passes a short connection message between the two players so their devices can find each other. If the host sets a room password, the lobby keeps only a scrambled (hashed) copy of it while the room is open. A room is forgotten when the host leaves, or after two hours of no activity.</li>
+  <li><strong>Direct connection.</strong> After that, the two players' devices connect directly to each other. Like any direct connection on the internet, this means each device can see the other's IP address.</li>
+  <li><strong>Relay.</strong> If a direct connection isn't possible, the game traffic goes through a relay server instead. The relay is either our own relay or a third-party relay service (currently Metered's Open Relay). Our own relay keeps only a daily total of how much data it has passed, so it can stay under a monthly limit. It doesn't keep a record of who played.</li>
+  <li><strong>The host's screen and sound.</strong> In online play, the host's game sends a live picture of the game and its game sound to the friend. The game does not use your microphone or camera.</li>
+</ul>
+<p>Cloudflare, and the relay service when it is used, handle your IP address to make the connection work. Their own privacy policies apply to what they do.</p>
+<h2>The play page</h2>
+<p>The browser version of the game is hosted on GitHub Pages. GitHub may log your IP address when you load the page, as described in GitHub's privacy statement. The play page has no analytics or advertising trackers of its own.</p>
+<h2>Optional: guest account, leaderboards and cloud saves (planned)</h2>
+<p>This feature is being built and is off unless you turn it on. When it's turned on:</p>
+<ul>
+  <li><strong>Guest account.</strong> The game creates an account for you with no name and no email. It gets a public display name like "Lamb-123abc", which you can change.</li>
+  <li><strong>Leaderboards.</strong> When you finish a game that counts, the game sends the result: both teams' points, how long the game lasted and the game version. Your display name, wins, games played and best winning margin appear on a public leaderboard.</li>
+  <li><strong>Cloud saves.</strong> The game can store your unlocks, kits and settings with your account, so you can pick them up on another device. Only you can read your save.</li>
+  <li><strong>Where it's stored.</strong> Accounts, results and saves are stored with Supabase, our database provider. Your device keeps a sign-in token so you stay signed in.</li>
+</ul>
+<h2>Optional: signing in with Google or Discord (planned)</h2>
+<p>You can link a Google or Discord account to your guest account, so you can sign in on another device and keep your scores. When you do, Google or Discord tells us your account ID and the basic profile details you allow, such as your username, profile picture and email address. We use these only to sign you in. We never get your Google or Discord password, and we don't post anything to your accounts.</p>
+<p>The Lamb Jam's Discord app is used for this sign-in. It doesn't read your messages or your servers.</p>
+<h2>Optional: playtest data (planned)</h2>
+<p>Playtesters can choose to share data that helps us fix the game. This is off unless a tester turns it on. When it's on:</p>
+<ul>
+  <li><strong>Error reports</strong> go to Sentry: the error message, where in the game it happened, your operating system, whether you are playing in a browser, and the game version.</li>
+  <li><strong>Gameplay events</strong> go to PostHog: when the game opens and closes, and the score and length of each finished game.</li>
+  <li>Each report carries only a random ID made on your device. It never includes your name, email or account.</li>
+</ul>
+<h2>How we use information</h2>
+<p>We use information only to run the game's features, keep online play working, fix bugs, and make the game better. We don't sell your information, we don't use it for advertising, and we don't share it except with the service providers named in this policy, or when the law requires it.</p>
+<h2>Service providers</h2>
+<ul>
+  <li><strong>Cloudflare:</strong> runs the online lobby.</li>
+  <li><strong>Metered:</strong> a relay service used when players can't connect directly.</li>
+  <li><strong>GitHub:</strong> hosts the play page.</li>
+  <li><strong>Supabase:</strong> stores guest accounts, leaderboards and cloud saves (planned).</li>
+  <li><strong>Google and Discord:</strong> optional sign-in (planned).</li>
+  <li><strong>Sentry and PostHog:</strong> optional playtest error reports and gameplay events (planned).</li>
+</ul>
+<h2>How long we keep it</h2>
+<ul>
+  <li>Room information is forgotten when the room closes.</li>
+  <li>Leaderboard results and cloud saves are kept while your account exists.</li>
+  <li>Playtest data is kept as long as it helps fix the game, and for no longer than the service's own retention limit.</li>
+</ul>
+<h2>Your choices and rights</h2>
+<ul>
+  <li>You can play without an account and without sharing playtest data.</li>
+  <li>You can ask us to see, correct or delete the information tied to your account by writing to [CONTACT EMAIL]. We'll answer within 30 days.</li>
+  <li>You can delete the data saved on your device at any time.</li>
+</ul>
+<h2>Children</h2>
+<p>The Lamb Jam's online accounts are not meant for children under 13, and we don't knowingly collect personal information from them. If you believe a child under 13 has given us personal information, write to [CONTACT EMAIL] and we'll delete it.</p>
+<h2>Changes to this policy</h2>
+<p>If we change what the game collects, we'll update this page and its effective date. If a change is important, we'll also say so in the game or in our Discord server.</p>
+<h2>Contact</h2>
+<p>[OWNER NAME], [CONTACT EMAIL]</p>
+</body>
+</html>
