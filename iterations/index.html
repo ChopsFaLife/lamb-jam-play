@@ -1,0 +1,94 @@
+<!DOCTYPE html>
+<!--
+  The Lamb Jam: art iterations page (Proposed 2026-12-12).
+  tools/build_web.sh copies this file to build/web/iterations/index.html, and the pictures from
+  docs/art/character-detail/ next to it, so the public demo has
+  https://chopsfalife.github.io/lamb-jam-play/iterations/ beside the game.
+  Plain HTML and CSS, no scripts: each picture is a link to itself, so a tap opens it full size for
+  pinch zoom on a phone. To add a pass: save its before/after JPEG in docs/art/character-detail/
+  and add one <section> below.
+-->
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>The Lamb Jam: art iterations</title>
+<style>
+	body { margin: 0; background: #14161a; color: #e9e6df; font: 16px/1.5 system-ui, sans-serif; }
+	main { max-width: 1100px; margin: 0 auto; padding: 16px; }
+	h1 { font-size: 1.5rem; margin: 0.5rem 0; }
+	h2 { font-size: 1.15rem; margin: 2rem 0 0.25rem; color: #f2c14e; }
+	p { margin: 0.25rem 0 0.75rem; color: #c9c5bc; }
+	img { width: 100%; height: auto; border-radius: 8px; display: block; background: #222; }
+	.play { display: inline-block; margin: 0.5rem 0 1rem; padding: 10px 16px; border-radius: 8px;
+		background: #2a9d8f; color: #fff; text-decoration: none; font-weight: 600; }
+	.note { font-size: 0.9rem; color: #9a968e; }
+</style>
+</head>
+<body>
+<main>
+	<h1>The Lamb Jam: art iterations</h1>
+	<p>Each pass's picture shows the players before it on the left and after it on the right.
+		Tap a picture to open it full size and zoom in.</p>
+	<a class="play" href="../">Play the game</a>
+	<p class="note">In the game, Settings &gt; Game &gt; Character detail switches between these passes
+		while you play. Phones skip the fur and cloth textures of passes 2 and 4 to save memory; turn on
+		"Fur textures on phones" in the same tab to see them.</p>
+
+	<section>
+		<h2>Passes 1 to 5, whole bodies</h2>
+		<p>Before any pass, then after all five.</p>
+		<a href="all_passes_bodies_before_after.jpg"><img src="all_passes_bodies_before_after.jpg" alt="Whole bodies before and after all five passes" loading="lazy"></a>
+	</section>
+	<section>
+		<h2>Passes 1 to 5, faces</h2>
+		<a href="all_passes_faces_before_after.jpg"><img src="all_passes_faces_before_after.jpg" alt="Faces before and after all five passes" loading="lazy"></a>
+	</section>
+	<section>
+		<h2>Pass 1: shading</h2>
+		<p>Real light falloff instead of two flat tones, a different shine for fur, skin, horn and cloth,
+			and a soft rim of light on fur, so bodies look round.</p>
+		<a href="pass1_before_after.jpg"><img src="pass1_before_after.jpg" alt="Pass 1 before and after" loading="lazy"></a>
+	</section>
+	<section>
+		<h2>Pass 2: fur, wool, scales and hide</h2>
+		<p>A fine bumpy surface and slight color variation, different for each animal.</p>
+		<a href="pass2_before_after.jpg"><img src="pass2_before_after.jpg" alt="Pass 2 before and after" loading="lazy"></a>
+	</section>
+	<section>
+		<h2>Pass 3: faces</h2>
+		<p>Glossy eyes, damp noses, ears that let light through, polished horns, claws and beaks.</p>
+		<a href="pass3_before_after.jpg"><img src="pass3_before_after.jpg" alt="Pass 3 before and after" loading="lazy"></a>
+	</section>
+	<section>
+		<h2>Pass 4: kit cloth</h2>
+		<p>A knit texture on socks, sleeves and bands, and a soft sheen on jerseys and shorts.</p>
+		<a href="pass4_before_after.jpg"><img src="pass4_before_after.jpg" alt="Pass 4 before and after" loading="lazy"></a>
+	</section>
+	<section>
+		<h2>Pass 5: sneakers and outline</h2>
+		<p>Rubber, leather, laces and metal each shine their own way, and the outline is thinner.</p>
+		<a href="pass5_before_after.jpg"><img src="pass5_before_after.jpg" alt="Pass 5 before and after" loading="lazy"></a>
+	</section>
+	<section>
+		<h2>Pass 6: cloth folds and moving hems</h2>
+		<p>Folds where a jersey and shorts really crease (hanging folds at the hem, pulls from the
+			armpits and crotch, a gathered waistband), darker in each crease, and hems that swing more
+			when the player runs. Top: before. Bottom: after.</p>
+		<a href="pass6_cloth_before_after.jpg"><img src="pass6_cloth_before_after.jpg" alt="Pass 6 cloth before and after" loading="lazy"></a>
+		<p>The gorilla's shorts in four moments a third of a second apart: the hem's shape changes.</p>
+		<a href="pass6_hems_moving.jpg"><img src="pass6_hems_moving.jpg" alt="Shorts hem in four moments" loading="lazy"></a>
+	</section>
+	<section>
+		<h2>Pass 6: headbands</h2>
+		<p>Each headband reshaped to sit on its own head or hair. Top: before. Bottom: after.</p>
+		<a href="pass6_headbands_before_after.jpg"><img src="pass6_headbands_before_after.jpg" alt="Headbands before and after" loading="lazy"></a>
+	</section>
+	<section>
+		<h2>The ten uniforms</h2>
+		<p>Pick them in Settings &gt; Game &gt; Home uniform and Away uniform, or on the Exhibition screen.</p>
+		<a href="uniforms_all_10.jpg"><img src="uniforms_all_10.jpg" alt="All ten uniforms" loading="lazy"></a>
+	</section>
+</main>
+</body>
+</html>
